@@ -182,3 +182,9 @@ Training requires a GPU. The included Colab notebook is configured for a T4.
 - **ViNT.** D. Shah, A. Sridhar, N. Dashora, K. Stachowicz, K. Black, N. Hirose, and S. Levine, "ViNT: A Foundation Model for Visual Navigation," CoRL 2023.
 - **SegFormer.** E. Xie, W. Wang, Z. Yu, A. Anandkumar, J. M. Alvarez, and P. Luo, "SegFormer: Simple and Efficient Design for Semantic Segmentation with Transformers," NeurIPS 2021. This project uses the [`nvidia/segformer-b0-finetuned-cityscapes-1024-1024`](https://huggingface.co/nvidia/segformer-b0-finetuned-cityscapes-1024-1024) checkpoint under the NVIDIA Source Code License for SegFormer, which permits non-commercial research and evaluation use. See [`code/SEGFORMER_LICENSE.txt`](code/SEGFORMER_LICENSE.txt).
 - **Cityscapes.** M. Cordts et al., "The Cityscapes Dataset for Semantic Urban Scene Understanding," CVPR 2016.
+
+## License
+
+My original code, results, and documentation in this repository are released under the [MIT License](LICENSE).
+
+The MIT License does not extend to third-party material. `code/train.py`, `code/dataset.py`, `code/vint.py`, `code/vint_net.py`, and `code/export_onnx.py` extend the UCLA CS 163 starter code, and the portions written by the course staff remain subject to the course's terms. Copies of these files inside `code/experiments/` follow the same terms. The SegFormer checkpoint is not included in this repository. It is downloaded at runtime and remains under the NVIDIA Source Code License for SegFormer ([`code/SEGFORMER_LICENSE.txt`](code/SEGFORMER_LICENSE.txt)), which permits non-commercial research and evaluation use only.
