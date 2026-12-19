@@ -1,0 +1,46 @@
+[
+ {
+  "epoch": 0,
+  "val_error": 0.4833144545555115,
+  "train_goal_max_steps": 32,
+  "recovery_yaw_deg": 12.0,
+  "init_checkpoint": "/content/drive/MyDrive/CS163/CS163-Projects-2026Fall-main/nav-project/runs/decoder_head_turn25/best.pt",
+  "train_mode": "decoder_head_goalxy"
+ },
+ {
+  "epoch": 1,
+  "val_error": 0.4752126932144165,
+  "turn_samples": 14914,
+  "train_samples": 59968,
+  "target_turn_fraction": 0.25,
+  "actual_turn_fraction": 0.24869930629669157,
+  "optimizer_steps": 937
+ },
+ {
+  "epoch": 2,
+  "val_error": 0.4575481414794922,
+  "turn_samples": 15149,
+  "train_samples": 59968,
+  "target_turn_fraction": 0.25,
+  "actual_turn_fraction": 0.2526180629669157,
+  "optimizer_steps": 937
+ },
+ {
+  "epoch": 3,
+  "val_error": 0.4491432309150696,
+  "turn_samples": 14859,
+  "train_samples": 59968,
+  "target_turn_fraction": 0.25,
+  "actual_turn_fraction": 0.24778215048025615,
+  "optimizer_steps": 937
+ },
+ {
+  "epoch": 4,
+  "val_error": 0.44924694299697876,
+  "turn_samples": 14964,
+  "train_samples": 59968,
+  "target_turn_fraction": 0.25,
+  "actual_turn_fraction": 0.24953308431163287,
+  "optimizer_steps": 937
+ }
+]

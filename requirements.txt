@@ -1,0 +1,21 @@
+# Packages required by the course simulator and evaluator
+numpy
+scipy
+pillow
+opencv-python-headless
+imageio
+imageio-ffmpeg
+plyfile
+trimesh
+python-fcl
+rtree
+onnx
+onnxruntime
+efficientnet_pytorch
+torch
+viser
+yourdfpy
+
+# Additional packages used by this project
+transformers   # frozen SegFormer-B0 segmenter (Runs 12-17)
+pandas         # diagnostic scripts

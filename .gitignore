@@ -1,0 +1,30 @@
+# Model weights and exported models
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.onnx.data
+*.safetensors
+
+# Course data, scenes, and archives (not redistributed)
+*.tar
+/data/
+/clips/
+/evaluation-scenes/
+/runs/
+
+# Generated outputs
+/videos/
+*.mp4
+*.gif
+
+# Python and notebooks
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/

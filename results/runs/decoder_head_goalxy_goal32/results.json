@@ -1,0 +1,539 @@
+{
+ "summary": {
+  "score": 28.3,
+  "collision_rate": 0.585,
+  "episodes": 53
+ },
+ "episodes": [
+  {
+   "scene": "8am",
+   "route": "dev_8am_0",
+   "success": true,
+   "collisions": 0,
+   "time": 7.03,
+   "path_length": 9.44,
+   "reason": "goal reached",
+   "episode": 0
+  },
+  {
+   "scene": "8am",
+   "route": "dev_8am_1",
+   "success": false,
+   "collisions": 1,
+   "time": 1.47,
+   "path_length": 1.54,
+   "reason": "collision",
+   "episode": 1
+  },
+  {
+   "scene": "8am",
+   "route": "dev_8am_2",
+   "success": false,
+   "collisions": 1,
+   "time": 2.7,
+   "path_length": 3.42,
+   "reason": "collision",
+   "episode": 2
+  },
+  {
+   "scene": "8am",
+   "route": "dev_8am_3",
+   "success": false,
+   "collisions": 1,
+   "time": 1.75,
+   "path_length": 2.05,
+   "reason": "collision",
+   "episode": 3
+  },
+  {
+   "scene": "8am",
+   "route": "dev_8am_4",
+   "success": false,
+   "collisions": 1,
+   "time": 1.35,
+   "path_length": 1.42,
+   "reason": "collision",
+   "episode": 4
+  },
+  {
+   "scene": "8am",
+   "route": "dev_8am_5",
+   "success": true,
+   "collisions": 0,
+   "time": 7.73,
+   "path_length": 10.5,
+   "reason": "goal reached",
+   "episode": 5
+  },
+  {
+   "scene": "8am",
+   "route": "dev_8am_6",
+   "success": false,
+   "collisions": 1,
+   "time": 2.82,
+   "path_length": 3.77,
+   "reason": "collision",
+   "episode": 6
+  },
+  {
+   "scene": "8am",
+   "route": "dev_8am_7",
+   "success": true,
+   "collisions": 0,
+   "time": 7.08,
+   "path_length": 9.83,
+   "reason": "goal reached",
+   "episode": 7
+  },
+  {
+   "scene": "8am",
+   "route": "dev_8am_8",
+   "success": false,
+   "collisions": 1,
+   "time": 1.3,
+   "path_length": 1.56,
+   "reason": "collision",
+   "episode": 8
+  },
+  {
+   "scene": "8am",
+   "route": "dev_8am_9",
+   "success": false,
+   "collisions": 1,
+   "time": 1.7,
+   "path_length": 2.18,
+   "reason": "collision",
+   "episode": 9
+  },
+  {
+   "scene": "8am",
+   "route": "dev_8am_10",
+   "success": true,
+   "collisions": 0,
+   "time": 7.03,
+   "path_length": 9.39,
+   "reason": "goal reached",
+   "episode": 10
+  },
+  {
+   "scene": "8am",
+   "route": "dev_8am_11",
+   "success": false,
+   "collisions": 1,
+   "time": 1.35,
+   "path_length": 1.3,
+   "reason": "collision",
+   "episode": 11
+  },
+  {
+   "scene": "8am",
+   "route": "dev_8am_12",
+   "success": false,
+   "collisions": 1,
+   "time": 1.17,
+   "path_length": 1.27,
+   "reason": "collision",
+   "episode": 12
+  },
+  {
+   "scene": "8am",
+   "route": "dev_8am_13",
+   "success": true,
+   "collisions": 0,
+   "time": 8.53,
+   "path_length": 11.54,
+   "reason": "goal reached",
+   "episode": 13
+  },
+  {
+   "scene": "8am",
+   "route": "dev_8am_14",
+   "success": true,
+   "collisions": 0,
+   "time": 7.1,
+   "path_length": 10.03,
+   "reason": "goal reached",
+   "episode": 14
+  },
+  {
+   "scene": "dark",
+   "route": "dev_dark_0",
+   "success": false,
+   "collisions": 1,
+   "time": 1.22,
+   "path_length": 1.25,
+   "reason": "collision",
+   "episode": 0
+  },
+  {
+   "scene": "dark",
+   "route": "dev_dark_1",
+   "success": false,
+   "collisions": 1,
+   "time": 2.45,
+   "path_length": 3.29,
+   "reason": "collision",
+   "episode": 1
+  },
+  {
+   "scene": "dark",
+   "route": "dev_dark_2",
+   "success": false,
+   "collisions": 1,
+   "time": 2.55,
+   "path_length": 3.28,
+   "reason": "collision",
+   "episode": 2
+  },
+  {
+   "scene": "dark",
+   "route": "dev_dark_3",
+   "success": false,
+   "collisions": 0,
+   "time": 1.95,
+   "path_length": 2.37,
+   "reason": "left the sidewalk",
+   "episode": 3
+  },
+  {
+   "scene": "dark",
+   "route": "dev_dark_4",
+   "success": false,
+   "collisions": 1,
+   "time": 1.32,
+   "path_length": 1.43,
+   "reason": "collision",
+   "episode": 4
+  },
+  {
+   "scene": "dark",
+   "route": "dev_dark_5",
+   "success": false,
+   "collisions": 1,
+   "time": 2.27,
+   "path_length": 3.04,
+   "reason": "collision",
+   "episode": 5
+  },
+  {
+   "scene": "dark",
+   "route": "dev_dark_6",
+   "success": false,
+   "collisions": 1,
+   "time": 1.95,
+   "path_length": 2.5,
+   "reason": "collision",
+   "episode": 6
+  },
+  {
+   "scene": "dark",
+   "route": "dev_dark_7",
+   "success": false,
+   "collisions": 0,
+   "time": 3.6,
+   "path_length": 5.06,
+   "reason": "left the sidewalk",
+   "episode": 7
+  },
+  {
+   "scene": "dark",
+   "route": "dev_dark_8",
+   "success": false,
+   "collisions": 0,
+   "time": 2.57,
+   "path_length": 3.37,
+   "reason": "left the sidewalk",
+   "episode": 8
+  },
+  {
+   "scene": "dark",
+   "route": "dev_dark_9",
+   "success": true,
+   "collisions": 0,
+   "time": 9.0,
+   "path_length": 12.89,
+   "reason": "goal reached",
+   "episode": 9
+  },
+  {
+   "scene": "dark",
+   "route": "dev_dark_10",
+   "success": false,
+   "collisions": 1,
+   "time": 2.82,
+   "path_length": 3.75,
+   "reason": "collision",
+   "episode": 10
+  },
+  {
+   "scene": "dark",
+   "route": "dev_dark_11",
+   "success": false,
+   "collisions": 1,
+   "time": 1.87,
+   "path_length": 2.39,
+   "reason": "collision",
+   "episode": 11
+  },
+  {
+   "scene": "dark",
+   "route": "dev_dark_12",
+   "success": false,
+   "collisions": 1,
+   "time": 2.25,
+   "path_length": 2.98,
+   "reason": "collision",
+   "episode": 12
+  },
+  {
+   "scene": "dark",
+   "route": "dev_dark_13",
+   "success": false,
+   "collisions": 1,
+   "time": 2.85,
+   "path_length": 3.89,
+   "reason": "collision",
+   "episode": 13
+  },
+  {
+   "scene": "round",
+   "route": "dev_round_0",
+   "success": false,
+   "collisions": 1,
+   "time": 0.9,
+   "path_length": 0.98,
+   "reason": "collision",
+   "episode": 0
+  },
+  {
+   "scene": "round",
+   "route": "dev_round_1",
+   "success": true,
+   "collisions": 0,
+   "time": 6.63,
+   "path_length": 8.98,
+   "reason": "goal reached",
+   "episode": 1
+  },
+  {
+   "scene": "round",
+   "route": "dev_round_2",
+   "success": false,
+   "collisions": 1,
+   "time": 1.27,
+   "path_length": 1.54,
+   "reason": "collision",
+   "episode": 2
+  },
+  {
+   "scene": "round",
+   "route": "dev_round_3",
+   "success": false,
+   "collisions": 1,
+   "time": 4.93,
+   "path_length": 6.8,
+   "reason": "collision",
+   "episode": 3
+  },
+  {
+   "scene": "round",
+   "route": "dev_round_4",
+   "success": true,
+   "collisions": 0,
+   "time": 7.65,
+   "path_length": 11.03,
+   "reason": "goal reached",
+   "episode": 4
+  },
+  {
+   "scene": "round",
+   "route": "dev_round_5",
+   "success": false,
+   "collisions": 1,
+   "time": 7.9,
+   "path_length": 11.46,
+   "reason": "collision",
+   "episode": 5
+  },
+  {
+   "scene": "round",
+   "route": "dev_round_6",
+   "success": true,
+   "collisions": 0,
+   "time": 6.48,
+   "path_length": 9.04,
+   "reason": "goal reached",
+   "episode": 6
+  },
+  {
+   "scene": "round",
+   "route": "dev_round_7",
+   "success": false,
+   "collisions": 1,
+   "time": 3.35,
+   "path_length": 4.28,
+   "reason": "collision",
+   "episode": 7
+  },
+  {
+   "scene": "hill",
+   "route": "dev_hill_0",
+   "success": false,
+   "collisions": 0,
+   "time": 2.6,
+   "path_length": 3.45,
+   "reason": "left the sidewalk",
+   "episode": 0
+  },
+  {
+   "scene": "hill",
+   "route": "dev_hill_1",
+   "success": false,
+   "collisions": 1,
+   "time": 1.4,
+   "path_length": 1.73,
+   "reason": "collision",
+   "episode": 1
+  },
+  {
+   "scene": "hill",
+   "route": "dev_hill_2",
+   "success": false,
+   "collisions": 1,
+   "time": 1.82,
+   "path_length": 2.21,
+   "reason": "collision",
+   "episode": 2
+  },
+  {
+   "scene": "hill",
+   "route": "dev_hill_3",
+   "success": true,
+   "collisions": 0,
+   "time": 8.23,
+   "path_length": 11.53,
+   "reason": "goal reached",
+   "episode": 3
+  },
+  {
+   "scene": "hill",
+   "route": "dev_hill_4",
+   "success": false,
+   "collisions": 1,
+   "time": 1.57,
+   "path_length": 1.99,
+   "reason": "collision",
+   "episode": 4
+  },
+  {
+   "scene": "hill",
+   "route": "dev_hill_5",
+   "success": false,
+   "collisions": 0,
+   "time": 3.72,
+   "path_length": 5.25,
+   "reason": "left the sidewalk",
+   "episode": 5
+  },
+  {
+   "scene": "hill",
+   "route": "dev_hill_6",
+   "success": false,
+   "collisions": 1,
+   "time": 2.62,
+   "path_length": 3.5,
+   "reason": "collision",
+   "episode": 6
+  },
+  {
+   "scene": "hill",
+   "route": "dev_hill_7",
+   "success": false,
+   "collisions": 0,
+   "time": 2.9,
+   "path_length": 3.53,
+   "reason": "left the sidewalk",
+   "episode": 7
+  },
+  {
+   "scene": "hill",
+   "route": "dev_hill_8",
+   "success": false,
+   "collisions": 1,
+   "time": 3.05,
+   "path_length": 4.2,
+   "reason": "collision",
+   "episode": 8
+  },
+  {
+   "scene": "hill",
+   "route": "dev_hill_9",
+   "success": false,
+   "collisions": 1,
+   "time": 2.37,
+   "path_length": 3.13,
+   "reason": "collision",
+   "episode": 9
+  },
+  {
+   "scene": "hill",
+   "route": "dev_hill_10",
+   "success": false,
+   "collisions": 0,
+   "time": 1.97,
+   "path_length": 2.43,
+   "reason": "left the sidewalk",
+   "episode": 10
+  },
+  {
+   "scene": "hill",
+   "route": "dev_hill_11",
+   "success": true,
+   "collisions": 0,
+   "time": 7.88,
+   "path_length": 10.89,
+   "reason": "goal reached",
+   "episode": 11
+  },
+  {
+   "scene": "hill",
+   "route": "dev_hill_12",
+   "success": false,
+   "collisions": 1,
+   "time": 2.7,
+   "path_length": 3.65,
+   "reason": "collision",
+   "episode": 12
+  },
+  {
+   "scene": "hill",
+   "route": "dev_hill_13",
+   "success": true,
+   "collisions": 0,
+   "time": 8.38,
+   "path_length": 12.0,
+   "reason": "goal reached",
+   "episode": 13
+  },
+  {
+   "scene": "hill",
+   "route": "dev_hill_14",
+   "success": true,
+   "collisions": 0,
+   "time": 6.38,
+   "path_length": 9.0,
+   "reason": "goal reached",
+   "episode": 14
+  },
+  {
+   "scene": "hill",
+   "route": "dev_hill_15",
+   "success": true,
+   "collisions": 0,
+   "time": 6.55,
+   "path_length": 9.03,
+   "reason": "goal reached",
+   "episode": 15
+  }
+ ]
+}
